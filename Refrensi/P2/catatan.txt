@@ -1,0 +1,14 @@
+komentar di tidak ada di php browser karena browser tidak mengkonsumsi komentar
+
+latihan 3 belajar menggunakan variable, dalam body semuanya php
+baris 8 deklarasi nilai variabel, variable diawali dengan simbol $ bertipe integer
+
+. artinya gabungan atau menggabungkan string hasilya di dolarkan atau di tampilkan
+.= artinya juga sama yaitu menggabungkan string
+
+latihan 5 
+untuk menampilkan isi variabel di dalam string pakenya petik ganda (")
+petik satu tidak bisa menampilkan isi variabel
+
+menghitung akar kuadrat menggunakan perintah sqrt
+ backslas digunakan untuk menuliskan variable tanpa meminta nilai

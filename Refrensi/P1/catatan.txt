@@ -1,0 +1,9 @@
+tidak muncul karena browser ini akan meminta ke server dengan default portnya 80
+jika selain 80 maka kits harus tulis
+
+localhost:81/info.php baru akan muncul
+
+
+
+kalo display off nanti errornya ngga dikasih tau atau tidak akan muncul peean kesalahan jika program kita ada kesalahan
+kalo display on nanti errornya dikasih tau
